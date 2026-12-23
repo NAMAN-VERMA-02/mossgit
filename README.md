@@ -72,3 +72,7 @@ Add `#capproof`, `#snapfind` and so on to the URL to open a specific garden.
 - [three.js](https://threejs.org): instanced meshes for the plants, a custom low-poly wave shader, and its post-processing add-ons for bloom, a two-pass tilt-shift blur and film grain
 - [GSAP](https://gsap.com) for camera moves
 - The Web Audio API for every sound and both music tracks
+
+## License
+
+MIT. See [LICENSE](LICENSE).
